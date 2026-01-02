@@ -1,0 +1,42 @@
+
+Monte Carlo Inventory Simulation — Recommendation Report
+
+Objective:
+Identify a reorder point that balances inventory holding cost and stockout risk.
+
+Dataset:
+Retail inventory dataset with real historical demand.
+Product Analyzed: P0001
+
+Methodology:
+1. Extracted historical daily demand (Units Sold).
+2. Calculated mean and standard deviation of demand.
+3. Generated 10,000 random demand scenarios using Monte Carlo simulation.
+4. Tested multiple reorder point levels.
+5. Computed probability of stockout for each reorder point.
+
+Key Demand Statistics:
+Average Demand: 136.27 units per period
+Demand Standard Deviation: 109.32 units
+
+Simulation Results:
+ Reorder Point  Stockout Probability
+           200                0.2773
+           300                0.0669
+           350                0.0235
+           400                0.0066
+           450                0.0026
+           500                0.0008
+
+Interpretation:
+Stockout probability significantly reduces when reorder point is more than average demand.
+Reorder levels below 350 units have high risk of stockout.
+Reorder points around 400–450 units keep risk very low and are operationally safe.
+
+Recommendation:
+Set optimal Reorder Point ≈ 420 units.
+This ensures high service levels and minimizes risk of lost sales while avoiding excessive overstocking.
+
+Conclusion:
+Monte Carlo simulation provides a statistically reliable and practical basis for inventory planning.
+This data-driven approach helps the business improve availability, reduce uncertainty, and support smarter inventory decisions.
